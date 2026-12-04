@@ -1,6 +1,0 @@
-polymorphism
-threading
-abstraction
-module
-iterator
-and many more
